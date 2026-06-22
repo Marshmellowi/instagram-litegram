@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiteGram</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>⚡</text></svg>">
+</head>
+<body>
+<nav id="nav">
+  <span class="brand">⚡ LiteGram</span>
+  <button data-view="reels">Reels</button>
+  <button data-view="home">Home</button>
+  <button data-view="explore">Explore</button>
+  <button data-view="saved">🔖 Saved</button>
+  <button data-view="liked">❤️ Liked</button>
+  <button data-view="history">🕘 History</button>
+  <button data-view="dms">DMs</button>
+  <button data-view="settings" title="Settings">⚙</button>
+  <span id="heap" title="JS heap used by this tab"></span>
+</nav>
+<main id="main"></main>
+<div id="modal" class="hidden"></div>
+<div id="cpanel" class="hidden"></div>
+<div id="toast"></div>
+<script src="emoji-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
